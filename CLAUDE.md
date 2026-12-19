@@ -1,7 +1,5 @@
 # CLAUDE.md
 
-**Always respond to the user in Brazilian Portuguese (pt-BR)**, regardless of the language of the conversation, an issue/PR or any file being discussed.
-
 Shared GrandArchives rules (layout, i18n core, how a page works, adding a language) live in the org-level `../CLAUDE.md` and the `add-language` skill.
 
 ## What this repo is
@@ -20,4 +18,3 @@ Static site published on GitHub Pages at `https://grand-archives.github.io/steph
 - The credits (sources, CC BY-SA attribution of Wikipedia and Stephen King Wiki) are mandatory in every language.
 - Footer copyright reads `© 2026 GrandArchives.`
 - Branch `master`.
-- Never add AI-attribution trailers (`Co-Authored-By`, `Claude-Session`, "Generated with ...") to commits or PR descriptions.
